@@ -188,7 +188,7 @@ SAYrekha-Web/
 │
 ├── Home.py
 │
-├── Pages/
+├── pages/
 │   └── 1_Optimizer.py
 │
 ├── .streamlit/
