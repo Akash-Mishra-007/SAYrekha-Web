@@ -5,7 +5,7 @@ A dark, animated introduction to the toolkit. The animations are drawn live in t
 browser by running the real algorithms (golden section, Newton, gradient descent,
 interpolation) step by step, not by playing a recorded video.
 
-Run:  streamlit run Home.py        (the optimizer lives in pages/1_Optimizer.py)
+Run:  streamlit run Home.py        (the optimizer lives in Pages/1_Optimizer.py)
 
 Suggestions sent from the "Help us improve" form are saved to suggestions.jsonl next to this file
 (one JSON object per line). They can also be emailed to the creators: see send_by_email() below.
@@ -50,7 +50,7 @@ CREATORS = [
          gmail="satyamprajapati9960@gmail.com",
          linkedin="https://www.linkedin.com/in/satyam-prajapati-012b6b283/"),
 ]
-OPTIMIZER_PAGE = "pages/1_Optimizer.py"
+OPTIMIZER_PAGE = "Pages/1_Optimizer.py"
 METHOD_NAMES = [
     "Bisection", "Trisection", "Dichotomous search", "Fibonacci search",
     "Golden section search", "Newton–Raphson", "Secant", "Gradient descent",
