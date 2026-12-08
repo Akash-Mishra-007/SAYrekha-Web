@@ -41,7 +41,7 @@ try:  # used for the live preview and the exact reference minimizer; solvers val
 except Exception:  # pragma: no cover
     _parse_function = None
 
-HOME_PAGE = "Home.py"
+HOME_PAGE = "home_page.py"
 
 # ─────────────────────────────────────────────
 # Page config
