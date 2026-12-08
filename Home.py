@@ -951,8 +951,10 @@ def launch(label: str, key: str):
     if st.button(label, type="primary", key=key):
         try:
             st.switch_page(OPTIMIZER_PAGE)
-        except Exception:
-            st.error(f"Could not open `{OPTIMIZER_PAGE}`. Check that the file exists next to this page.")
+        except Exception as error:
+            st.error(
+                f"Navigation error: {type(error).__name__}: {error}"
+            )
 
 
 def section(title: str, lead: str = "", sec_id: str = "", top: bool = True) -> None:
