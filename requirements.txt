@@ -1,0 +1,6 @@
+streamlit
+requests
+numpy
+plotly
+sympy
+SAYrekha==0.2.1
